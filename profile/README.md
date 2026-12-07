@@ -46,7 +46,7 @@ Built into BFO Website/app. A high performance server chat manager & RPG Game ma
 
 
 ## Discord Community
-We always welcome more! :D [Join us today!](https://discord.gg/yAvsJkYA) 
+We always welcome more! :D [Join us today!](https://discord.gg/blufantasyonline) 
 <!--
 
 **Here are some ideas to get you started:**
